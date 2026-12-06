@@ -74,8 +74,7 @@ class Manager:
 
     def get_apartment(self, apartment_key: str) -> Apartment | None:
         """Get an apartment by its key."""
-        # return self.apartments.get(apartment_key, None)
-        return 1
+        return self.apartments.get(apartment_key, None)
 
     def get_apartment_costs(
         self,

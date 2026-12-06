@@ -2,3 +2,4 @@ pydantic
 pylint
 pytest
 pytest-cov
+ruff

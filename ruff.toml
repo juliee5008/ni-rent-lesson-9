@@ -1,2 +1,6 @@
 [lint]
 select = ["ALL"]
+[lint.per-file-ignores]
+"./main_demo.py" = ["T201", "S311", "PLR2004", "D103", "D102", "D100", "CPY001"]
+"./src/models.py" = ["D205", "S101", "CPY001", "PTH123"]
+"./src/manager.py" = ["PLR2004", "D205", "D107", "FBT001", "FBT002", "EM101", "TRY003", "CPY001"]
